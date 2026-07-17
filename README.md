@@ -61,3 +61,8 @@ terraform -chdir=tests validate
 terraform -chdir=tests test
 ```
 
+## GCP docs used
+
+- [Shared VPC](https://cloud.google.com/vpc/docs/shared-vpc)
+- [VPC firewall rule fields and priorities](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_firewall)
+- [Cloud Run Direct VPC egress and network tags](https://cloud.google.com/run/docs/configuring/vpc-direct-vpc)
